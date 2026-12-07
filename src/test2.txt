@@ -1,0 +1,8 @@
+js, props, ui, web application, forms, router, component, onSubmit, multipages, react,  zustand, ux, 
+map, filter, onClick, state, buttons, links, validation, css, function, global state, nested routes
+
+Props- 
+props (properties) are used to pass data from a parent component to child component in react. 
+They make components reusable and help maitain a structured application. Props are read-only 
+meaning a child component cannot directly modify the values recieved from its parent 
+
