@@ -1,0 +1,10 @@
+js, props, ui, web application, forms, router, component, onSubmit, multipages, react,  zustand,
+ux, map, filter, onClick, state, buttons, links,validation,css,function,global state,nested routes
+
+React Router is used to create multipage web applications in React without reloading entire page. 
+It allows navigation between different components using routes, links and nested routes. 
+It improves user experience by making navigation smooth, organized and efficient.
+
+Zustand is a lightweight state management library used in React applications. 
+It helps manage global state across multiple components without passing props repeatedly 
+and easier to manage. 
