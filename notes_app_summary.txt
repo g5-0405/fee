@@ -1,0 +1,46 @@
+NOTES APP SUMMARY
+
+notes app has 8 files:
+App.jsx
+Auth.jsx
+index.css
+main.jsx
+Notes.jsx
+supabaseClient.js
+useAuthStore.js
+useNotesStore.jsx
+
+
+What is the need of these files
+App.jsx- it is the main file that controls what the users sees in the Notes App
+Auth.jsx- it handles user authentication. it allows user to create an account or log in to notes app
+index.css- it contains all the css components which provides styling 
+main.jsx- it is starting point of react application. it connects main app component to html page
+Notes.jsx- it handles all note related operation. it allows users to perform create, read, update, 
+           delete operations
+supabaseClient.js- it connects react application to supabase which provides backend services like 
+                authentication, database storage
+useAuthStore.js- it manages authentication related data and operations using zustand and supabase
+useNotesStore.jsx- it manages what notes the user has created
+
+
+Describe what is written in each file
+App.jsx- main component
+Auth.jsx- login and signup
+index.css- css
+main.jsx- entry point 
+Notes.jsx- notes interface
+supabaseClient.js- database connection
+useAuthStore.js- authentication state system
+useNotesStore.jsx- notes state management
+
+
+Describe flow of the system- 
+Notes application is developed using React.js, Zustand and Supabase. 
+First, the application checks whether the user is authenticated. If the user is not logged in, 
+they can sign up or sign in using their email and password. Supabase handles authentication. 
+After successful login, the Notes component is displayed. Users can create,view,edit and delete notes. 
+These operations are performed using Zustand stores, which communicate with the Supabase database. 
+Each user's notes are stored separately using their user ID. 
+Finally, the user can log out, which terminates their session.
+
